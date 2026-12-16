@@ -247,6 +247,25 @@ function resetQuiz(){
 function openQuiz(){ window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'quiz_start' }); document.getElementById('quizOverlay').classList.add('open'); document.documentElement.classList.add('modal-lock'); }
 function closeQuiz(){ document.getElementById('quizOverlay').classList.remove('open'); document.documentElement.classList.remove('modal-lock'); setTimeout(resetQuiz, 450); }
 
+// ── MIDWAY QUIZ POPUP ──
+function openQuizMidPopup(){ const el = document.getElementById('quizMidPopup'); if (el) el.hidden = false; }
+function closeQuizMidPopup(){ const el = document.getElementById('quizMidPopup'); if (el) el.hidden = true; try { sessionStorage.setItem('quizMidShown','1'); } catch(e){} }
+(function(){
+  if (!document.getElementById('quizMidPopup')) return;
+  if (sessionStorage.getItem('quizMidShown')) return;
+  let shown = false;
+  window.addEventListener('scroll', function(){
+    if (shown) return;
+    if (sessionStorage.getItem('quizMidShown')) return;
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    if (max > 0 && window.scrollY / max >= 0.45) {
+      shown = true;
+      openQuizMidPopup();
+    }
+  }, { passive: true });
+})();
+
 // ── END-OF-QUIZ PROMO (free first consultation) ──
 const quizPromo = { treatment: '', problems: '' };
 
@@ -728,7 +747,7 @@ function getChatCookie(key) {
     pruneActions();
     const d = cd();
     if (c.waMessage) {
-      botSay(c.reply, () => addCtaLink(waLink(c.waMessage), d.waCta, d.handoffText));
+      botSay(c.reply, () => addCtaLink(waLink(c.waMessage), c.cta || d.waCta, c.handoff || d.handoffText));
     } else {
       botSay(c.info, () => { if (c.url) addCtaLink(c.url, c.cta); });
     }
