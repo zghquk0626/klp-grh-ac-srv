@@ -130,13 +130,13 @@
 
 <main id="main">
 <section style="padding:120px 24px 60px;max-width:1000px;margin:0 auto;">
-  <a href="../" style="color:var(--text-muted);font-size:14px;text-decoration:none;" data-i18n="t_back">&#8592; Kembali ke Beranda</a>
+  <a href="../" style="color:#555;font-size:14px;text-decoration:none;" data-i18n="t_back">&#8592; Kembali ke Beranda</a>
   <h1 style="font-size:clamp(30px,5vw,46px);margin:16px 0 12px;" data-i18n="posts_h1">Artikel Terbaru</h1>
   <p style="font-size:17px;color:var(--text-main);margin:0 0 36px;" data-i18n="posts_lead">Artikel terbaru seputar kulit &amp; treatment dari Aesthetic Clinic Revolushine.</p>
-  <div id="posts-loading" style="text-align:center;padding:40px 20px;color:var(--text-muted);">
+  <div id="posts-loading" style="text-align:center;padding:40px 20px;color:#666;">
     <p style="font-size:18px;margin:0 0 8px;" data-i18n="posts_loading">Sedang memuat artikel terbaru&hellip;</p>
   </div>
-  <div id="posts-error" hidden style="text-align:center;padding:40px 20px;color:var(--text-muted);">
+  <div id="posts-error" hidden style="text-align:center;padding:40px 20px;color:#666;">
     <p style="font-size:17px;margin:0 0 12px;" data-i18n="posts_error">Artikel tidak dapat dimuat saat ini.</p>
     <a href="https://blog.revolushine.id/" style="color:var(--bg-dark);font-weight:600;" data-i18n="posts_visit">Kunjungi blog kami</a>
   </div>
@@ -147,7 +147,7 @@
   <div class="foot-grid">
     <div>
       <picture><source srcset="../img/revolushine-logo-main.webp" type="image/webp"><img loading="lazy" decoding="async" src="../img/revolushine-logo-main.png" alt="Aesthetic Clinic Revolushine" class="foot-logo-img" width="120" height="29"></picture>
-      <p style="font-size:17px;color:var(--text-muted);line-height:1.7" data-i18n-html="foot_desc">Perawatan estetika aman berbasis bukti ilmiah.<br>#InsecureNoMore</p>
+      <p style="font-size:17px;color:#555;line-height:1.7" data-i18n-html="foot_desc">Perawatan estetika aman berbasis bukti ilmiah.<br>#InsecureNoMore</p>
     </div>
     <div class="foot-col">
       <h2 data-i18n="foot_nav_h">Jelajahi</h2>
@@ -304,13 +304,13 @@
     var body = document.createElement('div');
     body.style.cssText = 'padding:20px 22px 24px;';
     var meta = document.createElement('p');
-    meta.style.cssText = 'font-size:13px;color:var(--text-muted);margin:0 0 8px;';
+    meta.style.cssText = 'font-size:13px;color:#666;margin:0 0 8px;';
     meta.textContent = fmtDate(entry.published ? entry.published.$t : '', L) + ' \u00b7 ' + readMins(content, L);
     var h = document.createElement('h2');
-    h.style.cssText = 'font-size:19px;margin:0 0 8px;line-height:1.4;';
+    h.style.cssText = 'font-size:19px;margin:0 0 8px;line-height:1.4;color:#222;';
     h.textContent = title;
     var p = document.createElement('p');
-    p.style.cssText = 'font-size:15px;color:var(--text-muted);margin:0 0 12px;line-height:1.65;';
+    p.style.cssText = 'font-size:15px;color:#555;margin:0 0 12px;line-height:1.65;';
     p.textContent = excerpt;
     var more = document.createElement('span');
     more.style.cssText = 'color:var(--bg-dark);font-size:15px;font-weight:600;';
@@ -327,7 +327,7 @@
     var L = lang === 'en' ? 'en' : 'id';
     grid.innerHTML = '';
     if (!cache.length) {
-      grid.innerHTML = '<p style="grid-column:1/-1;color:var(--text-muted);">' + esc(L === 'en' ? 'No articles yet.' : 'Belum ada artikel.') + '</p>';
+      grid.innerHTML = '<p style="grid-column:1/-1;color:#666;">' + esc(L === 'en' ? 'No articles yet.' : 'Belum ada artikel.') + '</p>';
       return;
     }
     cache.forEach(function(e) { grid.appendChild(card(e, L)); });

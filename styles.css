@@ -275,18 +275,18 @@ footer{background:var(--bg-primary);padding:80px 64px 40px;border-top:1px solid 
 .foot-logo{font-size:31px;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;color:var(--text-main)}
 .foot-col h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--text-main);margin-bottom:24px;font-weight:600}
 .foot-col ul{list-style:none;display:flex;flex-direction:column;gap:12px}
-.foot-col a{font-size:17px;color:var(--text-muted);font-weight:400;transition:color .3s}
+.foot-col a{font-size:17px;color:#555;font-weight:400;transition:color .3s}
 .foot-col a:hover{color:var(--accent)}
-.foot-icon-link{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--text-muted);font-weight:400;transition:color .3s;}
+.foot-icon-link{display:flex;align-items:center;gap:10px;font-size:17px;color:#555;font-weight:400;transition:color .3s;}
 .foot-icon-link:hover{color:var(--accent);}
 .foot-icon-link svg{flex-shrink:0;opacity:.7;}
-.foot-address{font-size:16px;color:var(--text-muted);line-height:1.65;margin-top:4px;}
+.foot-address{font-size:16px;color:#555;line-height:1.65;margin-top:4px;}
 .foot-nav-links{list-style:none;display:flex;flex-direction:column;gap:10px;}
-.foot-nav-links a{font-size:17px;color:var(--text-muted);font-weight:400;transition:color .3s;letter-spacing:.3px;}
+.foot-nav-links a{font-size:17px;color:#555;font-weight:400;transition:color .3s;letter-spacing:.3px;}
 .foot-nav-links a:hover{color:var(--accent);}
-.foot-nav-links .nav-quiz-btn{font-size:17px;color:var(--text-muted);font-weight:400;transition:color .3s;letter-spacing:.3px;}
+.foot-nav-links .nav-quiz-btn{font-size:17px;color:#555;font-weight:400;transition:color .3s;letter-spacing:.3px;}
 .foot-nav-links .nav-quiz-btn:hover{color:var(--accent);}
-.foot-bottom{border-top:1px solid rgba(212,130,157,.08);padding-top:24px;display:flex;justify-content:space-between;font-size:17px;color:var(--text-muted)}
+.foot-bottom{border-top:1px solid rgba(212,130,157,.08);padding-top:24px;display:flex;justify-content:space-between;font-size:17px;color:#555}
 
 .whatsapp-float-wrap{position:fixed;right:24px;bottom:24px;z-index:999;display:flex;align-items:center;transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s;}
 .whatsapp-float-wrap.hide{opacity:0;visibility:hidden;transform:scale(.5);pointer-events:none;}

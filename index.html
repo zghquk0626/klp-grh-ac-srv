@@ -537,6 +537,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section class="section" id="home-posts-section" style="padding:60px 24px;max-width:1200px;margin:0 auto;">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px;flex-wrap:wrap;gap:12px;">
+    <h2 style="font-size:clamp(28px,4vw,40px);color:#222;margin:0;" data-i18n="posts_h1">Artikel Terbaru</h2>
+    <a href="posts/" style="color:#D46091;font-weight:600;text-decoration:none;" data-i18n="posts_visit">Lihat semua →</a>
+  </div>
+  <div id="home-posts" style="display:flex;gap:20px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;">
+    <p style="color:#666;" data-i18n="posts_loading">Sedang memuat artikel terbaru…</p>
+  </div>
+</section>
+
 <section class="faq-section section">
   <div style="text-align:center;margin-bottom:64px;">
     <span class="tagline g-fade" data-i18n="faq_tagline">Have Questions?</span>
@@ -820,5 +830,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </form>
   </div>
 </div>
+
+<script>
+(function(){
+  var FEED='https://blog.revolushine.id/feeds/posts/default?alt=json-in-script&callback=__rvHomePosts&max-results=6';
+  var box=document.getElementById('home-posts');
+  if(!box) return;
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function strip(html){var d=document.createElement('div');d.innerHTML=html||'';return (d.textContent||'').replace(/\s+/g,' ').trim();}
+  function thumb(e){var h=e.content?e.content.$t:'';var m=/<img[^>]+src="([^"]+)"/i.exec(h||'');if(m)return m[1];var t=e.media$thumbnail&&e.media$thumbnail.url;if(t)return t.replace(/=s\d+(-c)?$/,'=s600');return 'img/revolushine-social-preview.jpg';}
+  function url(e){var l=e.link||[];for(var i=0;i<l.length;i++){if(l[i].rel==='alternate')return l[i].href;}return 'https://blog.revolushine.id/';}
+  window.__rvHomePosts=function(data){
+    var entries=(data&&data.feed&&data.feed.entry)||[];
+    entries.sort(function(a,b){return new Date(b.published.$t)-new Date(a.published.$t);});
+    box.innerHTML='';
+    if(!entries.length){box.innerHTML='<p style="color:#666;">Belum ada artikel.</p>';return;}
+    entries.slice(0,6).forEach(function(e){
+      var title=(e.title&&e.title.$t||'').trim()||'Tanpa Judul';
+      var u=url(e);
+      var txt=strip(e.content?e.content.$t:'');
+      var ex=txt.length>110?txt.slice(0,110).trimEnd()+'…':txt;
+      var a=document.createElement('a');
+      a.href=u;a.target='_blank';a.rel='noopener';
+      a.style.cssText='flex:0 0 280px;scroll-snap-align:start;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.06);text-decoration:none;color:inherit;';
+      var img=document.createElement('img');img.loading='lazy';img.decoding='async';img.src=thumb(e);img.alt='';img.style.cssText='width:100%;height:160px;object-fit:cover;display:block;';
+      var body=document.createElement('div');body.style.cssText='padding:16px 18px 20px;';
+      var h=document.createElement('h3');h.style.cssText='font-size:17px;margin:0 0 6px;line-height:1.4;color:#222;';h.textContent=title;
+      var p=document.createElement('p');p.style.cssText='font-size:14px;color:#555;margin:0 0 10px;line-height:1.6;';p.textContent=ex;
+      var more=document.createElement('span');more.style.cssText='color:#D46091;font-size:14px;font-weight:600;';more.textContent='Baca →';
+      body.appendChild(h);body.appendChild(p);body.appendChild(more);
+      a.appendChild(img);a.appendChild(body);
+      box.appendChild(a);
+    });
+  };
+  var s=document.createElement('script');s.src=FEED;s.async=true;
+  s.onerror=function(){box.innerHTML='<p style="color:#666;">Artikel tidak dapat dimuat saat ini.</p>';};
+  document.head.appendChild(s);
+  setTimeout(function(){if(!box.querySelector('a')){box.innerHTML='<p style="color:#666;">Artikel tidak dapat dimuat saat ini.</p>';}},12000);
+})();
+</script>
 </body>
 </html>
