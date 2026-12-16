@@ -1,0 +1,46 @@
+{
+  "_documentation": "Edit clinic details, contact, hours, social links, and GTM IDs here. Values are consumed by the site UI where implemented; keep phone in E.164 without spaces for wa.me links.",
+  "clinicName": "Aesthetic Clinic Revolushine",
+  "tagline": "Safe, evidence-based aesthetic care. #InsecureNoMore",
+  "url": "https://www.revolushine.id",
+  "phoneDisplay": "+62 877-3638-6388",
+  "phoneE164": "+6287736386388",
+  "whatsappNumber": "6287736386388",
+  "whatsappBaseUrl": "https://wa.me/6287736386388",
+  "email": "",
+  "address": {
+    "street": "Plaza Graha Famili, Ruko, Jl. Mayjend. Jonosewojo D-3A",
+    "area": "Pradahkalikendal, Dukuhpakis",
+    "city": "Surabaya",
+    "region": "Jawa Timur",
+    "postalCode": "60226",
+    "country": "ID",
+    "googleMapsQuery": "Aesthetic Clinic Revolushine Surabaya",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Aesthetic+Clinic+Revolushine+Surabaya",
+    "googleReviewUrl": "https://share.google/8bDS7EQUC5UBWy87x"
+  },
+  "geo": {
+    "latitude": -7.2824,
+    "longitude": 112.6732
+  },
+  "hours": {
+    "days": "Monday - Saturday",
+    "open": "09:00",
+    "close": "20:00",
+    "timezone": "WIB",
+    "schema": "Mo-Sa 09:00-20:00"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/revolushine.id/",
+    "tiktok": "https://www.tiktok.com/@revolushine.id"
+  },
+  "gtm": {
+    "mainContainerId": "GTM-N286JWZT",
+    "blogContainerId": "GTM-NV6QTR8H"
+  },
+  "analytics": {
+    "gaMeasurementId": "G-6V0XLB1LF7",
+    "metaPixelId": "4473264393002216"
+  },
+  "priceRange": "$$"
+}

@@ -1,0 +1,31 @@
+{
+  "_documentation": "Edit Dr. Yoanita's credentials, education, experience, bio, and photo here. Add new entries to the education/experience arrays; keep years as strings.",
+  "name": "Dr. Yoanita Pratiwi Budiwiyono, dipl. AAAM",
+  "shortName": "dr. Yoanita",
+  "title": "Owner & Founder",
+  "clinic": "Aesthetic Clinic Revolushine",
+  "credentials": "American Certified Aesthetic Doctor",
+  "alumniOf": "Universitas Diponegoro",
+  "priorExperience": "Beyoutiful by dr. Tompi",
+  "photo": "img/revolushine.dryoanita.jpg",
+  "photoWebp": "img/revolushine.dryoanita.webp",
+  "bio": {
+    "id": "Aesthetic Clinic Revolushine dibangun untuk menjembatani kesenjangan antara keunggulan klinis dan kepedulian yang tulus. Dipimpin oleh Dr. Yoanita, kami menyediakan ruang di mana kekhawatiranmu didengar dan perawatan dirancang khusus untukmu.",
+    "en": "Aesthetic Clinic Revolushine was built to bridge the gap between clinical excellence and heartfelt care. Led by Dr. Yoanita, we provide a sanctuary where your concerns are heard, and treatments are meticulously customized."
+  },
+  "education": [
+    { "year": "2012", "title": "FK Universitas Diponegoro", "description": { "id": "Pendidikan kedokteran", "en": "Medical degree" } },
+    { "year": "2021", "title": "American Academy of Aesthetic Medicine Board-Certified Diploma of Aesthetic Medicine", "description": { "id": "American Certified Aesthetic Doctor", "en": "American Certified Aesthetic Doctor" } }
+  ],
+  "experience": [
+    { "year": "2020", "title": "Beyoutiful by dr. Tompi" },
+    { "year": "2021", "title": "Beyoutiful by dr. Tompi Bandung" },
+    { "year": "2022-2024", "title": "Beyoutiful by dr. Tompi Surabaya" },
+    { "year": "2024-Now", "title": "Owner & Founder — Aesthetic Clinic Revolushine" }
+  ],
+  "usps": [
+    "Ditangani Langsung dr. Yoanita (Eks Beyoutiful by dr. Tompi)",
+    "Konsultasi Pertama 100% GRATIS",
+    "Tanpa Hard Upselling — Sesuai Kebutuhan Kulit"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "_documentation": "Add/edit testimonials here. Each item: author, treatment, quote (id/en), rating.",
+  "testimonials": [
+    { "author": "Ventiana", "treatment": "Aesthetic Clinic Revolushine", "rating": 5, "quote": { "id": "Dokternya kompeten banget, produknya bagus, dan hasilnya memang terlihat nyata.", "en": "Highly skilled doctor, excellent products — the results are truly visible." } },
+    { "author": "Fonny Tanigar", "treatment": "Facial", "rating": 5, "quote": { "id": "Baru sekali facial langsung hasilnya terasa, servicenya juga memuaskan!", "en": "After just one facial, the results were already noticeable. Service was excellent too!" } },
+    { "author": "Yenita", "treatment": "Aesthetic Clinic Revolushine", "rating": 5, "quote": { "id": "Dokter Yoan komunikatif banget, hasilnya sesuai harapan, dan harganya masuk di budget.", "en": "Dr. Yoan is so communicative, results are great, and the pricing fits my budget." } },
+    { "author": "Jessica Wijaya", "treatment": "Filler Bibir", "rating": 5, "quote": { "id": "Hasil filler bibirnya bagus banget. Puas karena hasilnya terlihat natural.", "en": "The lip filler results are amazing — so satisfied because it looks completely natural." } }
+  ]
+}

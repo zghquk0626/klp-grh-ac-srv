@@ -4,10 +4,22 @@ Disallow: /img/revolushine-beforeafter/analisis-revolushine.html
 Disallow: /generate_treatment_pages.py
 Disallow: /convert_to_webp.py
 
-User-agent: GPTBot
+User-agent: Googlebot
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://revolushine.id/sitemap.xml
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://www.revolushine.id/sitemap.xml

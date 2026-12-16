@@ -1,0 +1,29 @@
+{
+  "_documentation": "Toggle promos with isActive. Add/edit title, subtitle, image, startingPrice, validity/urgency badge, and waMessage. TODO: adjust startingPrice values and validity dates.",
+  "promos": [
+    {
+      "id": "hyaluronic-glow",
+      "isActive": true,
+      "title": { "id": "Promo Hyaluronic Glow — Kulit Lebih Cerah & Lembap", "en": "Hyaluronic Glow Promo — Brighter, Hydrated Skin" },
+      "subtitle": { "id": "Skinbooster Hyaluronic untuk kulit glowing natural", "en": "Hyaluronic Skinbooster for natural glow" },
+      "image": "img/revolushine-promo/20260924_hyaluronicpromo.jpeg",
+      "imageWebp": "img/revolushine-promo/20260924_hyaluronicpromo.webp",
+      "startingPrice": "Mulai dari Rp 350.000 // TODO: Update exact price",
+      "urgencyBadge": { "id": "Kuota Terbatas Bulan Ini", "en": "Limited Quota This Month" },
+      "validity": "2026-12-31",
+      "waMessage": "Halo Revolushine, saya tertarik dengan Promo Hyaluronic Glow dari website [WEB-PROMO]. Boleh info jadwal dengan dr. Yoanita?"
+    },
+    {
+      "id": "hyaluronic-boost",
+      "isActive": true,
+      "title": { "id": "Promo Hyaluronic Boost — Hidrasi Maksimal", "en": "Hyaluronic Boost Promo — Maximum Hydration" },
+      "subtitle": { "id": "Paket Skinbooster untuk kulit lebih kenyal", "en": "Skinbooster package for plumper skin" },
+      "image": "img/revolushine-promo/20260924_hyaluronicpromo2.jpeg",
+      "imageWebp": "img/revolushine-promo/20260924_hyaluronicpromo2.webp",
+      "startingPrice": "Mulai dari Rp 500.000 // TODO: Update exact price",
+      "urgencyBadge": { "id": "Promo Terbatas", "en": "Limited Promo" },
+      "validity": "2026-12-31",
+      "waMessage": "Halo Revolushine, saya tertarik dengan Promo Hyaluronic Boost dari website [WEB-PROMO]. Boleh info jadwal dengan dr. Yoanita?"
+    }
+  ]
+}

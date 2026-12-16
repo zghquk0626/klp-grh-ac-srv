@@ -1,0 +1,52 @@
+{
+  "_documentation": "Add/edit treatments here. Each category has an items array; fields: name, desc (id/en), downtime, startingPrice (display string like 'Mulai dari Rp 350.000'), waMessage template. TODO: replace placeholder startingPrice values with clinic-approved prices.",
+  "categories": [
+    {
+      "id": "skin-rejuvenation",
+      "title": "Skin Rejuvenation & Boosters",
+      "startingPrice": "Mulai dari Rp 350.000 // TODO: Update exact price",
+      "waMessage": "Halo Revolushine, saya tertarik dengan {item_name} dari website [WEB-TREATMENT]. Boleh info jadwal dengan dr. Yoanita?",
+      "items": [
+        { "name": "Skinbooster (HA Glow / HA Boost / HA Revive)", "desc": { "id": "Membantu menghidrasi kulit dari dalam.", "en": "Helps hydrate skin from within." }, "downtime": "Minimal", "startingPrice": "Mulai dari Rp 350.000 // TODO: Update exact price" },
+        { "name": "Salmon DNA (PN / PDRN)", "desc": { "id": "Membantu meningkatkan kelembaban dan mencerahkan kulit.", "en": "Helps improve skin moisture and brightness." }, "downtime": "Minimal", "startingPrice": "Mulai dari Rp 500.000 // TODO: Update exact price" }
+      ]
+    },
+    {
+      "id": "clarity-texture",
+      "title": "Clarity, Texture & Peeling",
+      "startingPrice": "Mulai dari Rp 250.000 // TODO: Update exact price",
+      "waMessage": "Halo Revolushine, saya tertarik dengan {item_name} dari website [WEB-TREATMENT]. Boleh info jadwal dengan dr. Yoanita?",
+      "items": [
+        { "name": "Diamond Silk", "desc": { "id": "Quick facial yang mengangkat sel kulit mati.", "en": "Quick facial removing dead skin cells." }, "downtime": "No downtime", "startingPrice": "Mulai dari Rp 250.000 // TODO: Update exact price" }
+      ]
+    },
+    {
+      "id": "lifting-contouring",
+      "title": "Lifting & Contouring",
+      "startingPrice": "Mulai dari Rp 1.500.000 // TODO: Update exact price",
+      "waMessage": "Halo Revolushine, saya tertarik dengan {item_name} dari website [WEB-TREATMENT]. Boleh info jadwal dengan dr. Yoanita?",
+      "items": [
+        { "name": "LIFU Face & Neck", "desc": { "id": "Treatment non injeksi untuk mengencangkan dan lifting.", "en": "Non-injectable lifting and tightening." }, "downtime": "No downtime", "startingPrice": "Mulai dari Rp 1.500.000 // TODO: Update exact price" },
+        { "name": "Dermal Filler", "desc": { "id": "Menambah volume dan memperbaiki kontur wajah.", "en": "Adds volume and improves facial contour." }, "downtime": "3 days", "startingPrice": "Mulai dari Rp 2.500.000 // TODO: Update exact price" }
+      ]
+    },
+    {
+      "id": "targeted-solutions",
+      "title": "Targeted Solutions",
+      "startingPrice": "Mulai dari Rp 500.000 // TODO: Update exact price",
+      "waMessage": "Halo Revolushine, saya tertarik dengan {item_name} dari website [WEB-TREATMENT]. Boleh info jadwal dengan dr. Yoanita?",
+      "items": [
+        { "name": "Hair Plasma", "desc": { "id": "Perawatan kulit kepala untuk mencegah kerontokan.", "en": "Scalp treatment to prevent hair loss." }, "downtime": "No downtime", "startingPrice": "Mulai dari Rp 500.000 // TODO: Update exact price" }
+      ]
+    },
+    {
+      "id": "facial-experience",
+      "title": "Facial Experience",
+      "startingPrice": "Mulai dari Rp 200.000 // TODO: Update exact price",
+      "waMessage": "Halo Revolushine, saya tertarik dengan {item_name} dari website [WEB-TREATMENT]. Boleh info jadwal dengan dr. Yoanita?",
+      "items": [
+        { "name": "Facial Luxury", "desc": { "id": "Facial dengan produk premium Eropa.", "en": "Facial with premium European products." }, "downtime": "No downtime", "startingPrice": "Mulai dari Rp 200.000 // TODO: Update exact price" }
+      ]
+    }
+  ]
+}

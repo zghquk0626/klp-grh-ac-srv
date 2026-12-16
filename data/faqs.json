@@ -1,0 +1,9 @@
+{
+  "_documentation": "Add/edit FAQ items here. Each item has question and answer in id/en. JSON-LD FAQPage can be generated from this data.",
+  "faqs": [
+    { "id": "faq1", "question": { "id": "Treatment apa saja yang tersedia di Aesthetic Clinic Revolushine?", "en": "What treatments does Aesthetic Clinic Revolushine offer?" }, "answer": { "id": "Aesthetic Clinic Revolushine menawarkan berbagai perawatan estetika termasuk Botox, Filler, LIFU lifting, Skinbooster, DNA Salmon, Hair Plasma, dan lainnya.", "en": "Aesthetic Clinic Revolushine offers a comprehensive range of aesthetic treatments including Botox, Filler, LIFU lifting, Skinbooster, DNA Salmon, Hair Plasma, and more." } },
+    { "id": "faq2", "question": { "id": "Apakah konsultasi gratis?", "en": "Is the consultation free?" }, "answer": { "id": "Ya. Konsultasi pertamamu dengan Dr. Yoanita sepenuhnya gratis.", "en": "Yes. Your first consultation with Dr. Yoanita is fully complimentary." } },
+    { "id": "faq3", "question": { "id": "Berapa lama hasil treatmentnya mulai terlihat?", "en": "When will results start to show?" }, "answer": { "id": "Hasil treatment biasanya mulai terlihat sekitar 3 hingga 7 hari.", "en": "Results typically start to appear within 3 to 7 days." } },
+    { "id": "faq4", "question": { "id": "Apakah ada downtime setelah treatment?", "en": "Is there downtime after treatments?" }, "answer": { "id": "Beberapa treatment membutuhkan downtime sekitar 3 hari; Facial, Peeling, Diamond Silk, dan LIFU tidak ada downtime.", "en": "Some treatments require around 3 days downtime; Facial, Peeling, Diamond Silk, and LIFU have no downtime." } }
+  ]
+}

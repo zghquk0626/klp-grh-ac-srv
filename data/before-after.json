@@ -1,0 +1,54 @@
+{
+  "_documentation": "Add/edit before-after cases here. Each case needs before/after image paths and en/id copy. Ensure Indonesian mode uses id copy (not English).",
+  "cases": [
+    {
+      "id": "lip-filler",
+      "before": "img/revolushine-beforeafter/revolushine-beforefillerbibir.webp",
+      "after": "img/revolushine-beforeafter/revolushine-afterfillerbibir.webp",
+      "en": { "tagline": "Lip Filler", "title": "Fuller Lips,<br>Naturally Defined.", "copy": "Lip filler is an injectable treatment that adds volume to the lips for a more balanced, proportionate look. Results are visible immediately once the procedure is complete." },
+      "id": { "tagline": "Filler Bibir", "title": "Bibir Lebih Bervolume,<br>Terlihat Natural.", "copy": "Filler bibir adalah treatment injeksi pada area bibir yang bertujuan untuk menambah volume bibir sehingga terlihat lebih proporsional. Hasil filler bibir terlihat langsung ketika tindakan selesai dilakukan." }
+    },
+    {
+      "id": "scar-acne",
+      "before": "img/revolushine-beforeafter/revolushine-beforescaracne.webp",
+      "after": "img/revolushine-beforeafter/revolushine-afterscaracne.webp",
+      "en": { "tagline": "Scar & Acne Treatment", "title": "Smoother Skin,<br>Scars Minimized.", "copy": "Treatment designed to improve skin texture, minimize acne scars, and stimulate collagen production. Results typically appear gradually over several months." },
+      "id": { "tagline": "Scar Acne Treatment", "title": "Kulit Lebih Halus,<br>Bekas Minimal.", "copy": "Treatment yang bertujuan untuk memperbaiki tekstur kulit, menyamarkan bekas jerawat, dan merangsang kolagen. Hasil biasanya terlihat bertahap dalam beberapa bulan." }
+    },
+    {
+      "id": "chin-filler",
+      "before": "img/revolushine-beforeafter/revolushine-beforefillerdagu.webp",
+      "after": "img/revolushine-beforeafter/revolushine-afterfillerdagu.webp",
+      "en": { "tagline": "Chin Filler", "title": "Defined Contour,<br>No Surgery.", "copy": "Chin filler is an injectable treatment that adds volume and improves facial contour. Results are visible immediately." },
+      "id": { "tagline": "Filler Dagu", "title": "Kontur Wajah Lebih Tegas,<br>Tanpa Operasi.", "copy": "Filler dagu adalah treatment injeksi untuk menambah volume dan memperbaiki kontur wajah. Hasil terlihat langsung." }
+    },
+    {
+      "id": "skinbooster",
+      "before": "img/revolushine-beforeafter/revolushine-beforeskinbooster.webp",
+      "after": "img/revolushine-beforeafter/revolushine-afterskinbooster.webp",
+      "en": { "tagline": "Skinbooster", "title": "Glowing Skin,<br>From Within.", "copy": "Injectable treatment that improves skin quality — fading dark spots and boosting elasticity. Results typically visible within 1-3 days." },
+      "id": { "tagline": "Skinbooster", "title": "Kulit Glowing,<br>Dari Dalam.", "copy": "Treatment injeksi untuk meningkatkan kualitas kulit, menyamarkan noda, dan membuat kulit lebih kenyal. Hasil biasanya terlihat dalam 1-3 hari." }
+    },
+    {
+      "id": "hair-plasma",
+      "before": "img/revolushine-beforeafter/revolushine-beforehairplasma.webp",
+      "after": "img/revolushine-beforeafter/revolushine-afterhairplasma.webp",
+      "en": { "tagline": "Hair Plasma", "title": "Fuller Hair,<br>Less Shedding.", "copy": "Hair Plasma helps reduce hair loss and stimulate growth. Results vary and may require multiple sessions." },
+      "id": { "tagline": "Hair Plasma", "title": "Rambut Lebih Lebat,<br>Kerontokan Berkurang.", "copy": "Hair plasma membantu mengurangi kerontokan dan merangsang pertumbuhan rambut. Hasil bervariasi dan membutuhkan beberapa sesi." }
+    },
+    {
+      "id": "melasma",
+      "before": "img/revolushine-beforeafter/revolushine-beforemelasma.webp",
+      "after": "img/revolushine-beforeafter/revolushine-aftermelasma.webp",
+      "en": { "tagline": "Melasma Treatment", "title": "Pigmentation Faded,<br>Brighter Skin.", "copy": "Melasma injection targets dark pigmentation. Results vary and may require repeat sessions." },
+      "id": { "tagline": "Melasma", "title": "Pigmen Teratasi,<br>Wajah Lebih Cerah.", "copy": "Melasma adalah treatment injeksi untuk menyamarkan pigmen hitam. Hasil bervariasi dan butuh pengulangan." }
+    },
+    {
+      "id": "lifu",
+      "before": "img/revolushine-beforeafter/revolushine-beforelifu.webp",
+      "after": "img/revolushine-beforeafter/revolushine-afterlifu.webp",
+      "en": { "tagline": "LIFU", "title": "Defined Contour,<br>No Needles.", "copy": "LIFU targets fat, tightens skin, and provides lifting without needles or downtime." },
+      "id": { "tagline": "LIFU", "title": "Wajah Lebih Tegas,<br>Tanpa Jarum.", "copy": "Lifu membakar lemak, mengencangkan kulit, dan memberikan efek lifting tanpa jarum dan tanpa downtime." }
+    }
+  ]
+}

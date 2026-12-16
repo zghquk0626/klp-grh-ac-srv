@@ -223,7 +223,7 @@ function showResult(){
   document.querySelectorAll('.qdot').forEach(d => d.classList.add('on'));
   document.getElementById('resName').textContent = result.n;
   document.getElementById('resDesc').textContent = result.d;
-  const msg = `Saya melihat treatment ${result.n} dari website Aesthetic Clinic Revolushine, apakah bisa konsultasi terlebih dahulu?`;
+  const msg = `Halo Revolushine, saya baru selesai Treatment Quiz di website [WEB-QUIZ] dengan rekomendasi: ${result.n}. Saya ingin konsultasi gratis dengan dr. Yoanita.`;
   document.getElementById('resWA').href = `https://wa.me/6287736386388?text=${encodeURIComponent(msg)}`;
   quizPromo.treatment = result.n;
   quizPromo.problems = getQuizProblemLabels();
@@ -232,6 +232,8 @@ function showResult(){
   const promoWa = document.getElementById('qpromoOpenWa');
   if (promoWa) promoWa.removeAttribute('href');
   document.getElementById('qresult').classList.add('on');
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'quiz_complete', treatment: result.n });
 }
 
 function resetQuiz(){
@@ -242,7 +244,7 @@ function resetQuiz(){
   document.getElementById('q1').classList.add('on');
   document.querySelectorAll('.qdot').forEach((d,i) => d.classList.toggle('on', i===0));
 }
-function openQuiz(){ document.getElementById('quizOverlay').classList.add('open'); document.documentElement.classList.add('modal-lock'); }
+function openQuiz(){ window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'quiz_start' }); document.getElementById('quizOverlay').classList.add('open'); document.documentElement.classList.add('modal-lock'); }
 function closeQuiz(){ document.getElementById('quizOverlay').classList.remove('open'); document.documentElement.classList.remove('modal-lock'); setTimeout(resetQuiz, 450); }
 
 // ── END-OF-QUIZ PROMO (free first consultation) ──
@@ -342,6 +344,23 @@ const resultsCases = [
 ];
 
 let activeCase = 0;
+
+// Ensure the initial Before/After copy follows the active language on first load
+// (resultsCases is defined after i18n.js runs its initial setLang()).
+(function initBaCopy() {
+  try {
+    const c = resultsCases[activeCase];
+    if (!c) return;
+    const lang = (typeof currentLang !== 'undefined') ? currentLang : 'id';
+    const d = c[lang] || c.en;
+    const tagEl = document.getElementById('baTagline');
+    const titleEl = document.getElementById('baTitle');
+    const copyEl = document.getElementById('baCopy');
+    if (tagEl) tagEl.textContent = d.tagline;
+    if (titleEl) titleEl.innerHTML = d.title;
+    if (copyEl) copyEl.textContent = d.copy;
+  } catch (e) {}
+})();
 
 function preloadImage(src) {
   return new Promise(resolve => {
@@ -897,4 +916,16 @@ function getChatCookie(key) {
     if (release) { release(); release = null; }
     if (lastFocus) lastFocus.focus();
   };
+})();
+
+// ── GTM CONVERSION EVENT: WhatsApp clicks ──
+(function() {
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function(e) {
+    const el = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]') : null;
+    if (!el) return;
+    const section = el.closest('section, header, footer, nav, .quiz-overlay, .whatsapp-float-wrap, .mobile-menu');
+    const cta_location = section ? (section.id || section.className || 'page') : 'page';
+    window.dataLayer.push({ event: 'whatsapp_click', cta_location: cta_location, item_name: (el.textContent || '').trim() });
+  }, true);
 })();

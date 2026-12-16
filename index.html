@@ -29,14 +29,13 @@
 <link rel="preload" as="font" type="font/ttf" href="font/Poppins-Regular.ttf" crossorigin>
 <link rel="icon" type="image/png" href="img/rev-icon-web.png" />
 <link rel="apple-touch-icon" href="img/rev-icon-web.png" />
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6V0XLB1LF7"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6V0XLB1LF7');
-</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N286JWZT');</script>
+<!-- End Google Tag Manager -->
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -59,36 +58,52 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "name": "Aesthetic Clinic Revolushine",
-  "url": "https://revolushine.id/",
-  "logo": "https://revolushine.id/img/revolushine-logo-main.png",
-  "description": "Aesthetic Clinic Revolushine Surabaya — safe, evidence-based care with LIFU, filler, facial, skin rejuvenation, hair plasma, and consultation by Dr. Yoanita.",
-  "telephone": "+6287736386388",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Plaza Graha Famili, Ruko, Jl. Mayjend. Jonosewojo D-3A",
-    "addressLocality": "Pradahkalikendal, Dukuhpakis",
-    "addressRegion": "Surabaya",
-    "postalCode": "60221",
-    "addressCountry": "ID"
-  },
-  "openingHoursSpecification": [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-      "opens": "09:00",
-      "closes": "20:00"
+      "@type": ["MedicalClinic", "LocalBusiness"],
+      "@id": "https://www.revolushine.id/#clinic",
+      "name": "Aesthetic Clinic Revolushine",
+      "url": "https://www.revolushine.id",
+      "telephone": "+6287736386388",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plaza Graha Famili, Ruko, Jl. Mayjend. Jonosewojo D-3A",
+        "addressLocality": "Pradahkalikendal, Dukuhpakis",
+        "addressRegion": "Surabaya",
+        "postalCode": "60226",
+        "addressCountry": "ID"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": -7.2824, "longitude": 112.6732 },
+      "openingHours": "Mo-Sa 09:00-20:00",
+      "sameAs": [
+        "https://www.instagram.com/revolushine.id/",
+        "https://www.tiktok.com/@revolushine.id",
+        "https://share.google/8bDS7EQUC5UBWy87x"
+      ]
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://www.revolushine.id/#doctor",
+      "name": "Dr. Yoanita Pratiwi Budiwiyono, dipl. AAAM",
+      "medicalSpecialty": "Aesthetic Medicine",
+      "alumniOf": "Universitas Diponegoro",
+      "hasCredential": "American Certified Aesthetic Doctor",
+      "worksFor": { "@id": "https://www.revolushine.id/#clinic" },
+      "description": "Owner & Founder of Aesthetic Clinic Revolushine; prior experience at Beyoutiful by dr. Tompi."
+    },
+    {
+      "@type": "OfferCatalog",
+      "name": "Aesthetic Treatments",
+      "itemListElement": [
+        { "@type": "MedicalProcedure", "name": "LIFU Face & Neck" },
+        { "@type": "MedicalProcedure", "name": "Dermal Filler" },
+        { "@type": "MedicalProcedure", "name": "Skinbooster Salmon DNA" },
+        { "@type": "MedicalProcedure", "name": "Botox Rahang" },
+        { "@type": "MedicalProcedure", "name": "Medical Facial" },
+        { "@type": "MedicalProcedure", "name": "Hair Plasma" }
+      ]
     }
-  ],
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": -7.2824,
-    "longitude": 112.6732
-  },
-  "sameAs": [
-    "https://www.instagram.com/revolushine.id/",
-    "https://www.tiktok.com/@revolushine.id"
   ]
 }
 </script>
@@ -121,6 +136,10 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
 <noscript><link rel="stylesheet" href="css/chat.css"></noscript>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N286JWZT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <a class="skip-link" href="#main" data-i18n="skip_link">Lewati ke konten utama</a>
 
 <nav id="nav">
@@ -135,7 +154,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <button class="lang-btn active" id="langEn" onclick="setLang('en')">ENG</button>
       <button class="lang-btn" id="langId" onclick="setLang('id')">IND</button>
     </li>
-    <li><a href="https://wa.me/6287736386388?text=Saya%20melihat%20treatment%20wajah%20dari%20website%20Aesthetic%20Clinic%20Revolushine%2C%20apakah%20bisa%20konsultasi%20terlebih%20dahulu%3F" class="nav-cta" data-i18n="nav_book">Book Consultation</a></li>
+    <li><a href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20dari%20website%20revolushine.id%20%5BWEB-NAV%5D%20ingin%20jadwalkan%20Konsultasi%20Pertama%20Gratis%20dengan%20dr.%20Yoanita." class="nav-cta" data-i18n="nav_book">Book Consultation</a></li>
   </ul>
   <div class="lang-switcher mobile-lang">
     <button class="lang-btn active" id="mobileLangEn" onclick="setLang('en')">ENG</button>
@@ -154,7 +173,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
     <li><a href="#about" onclick="toggleMobileMenu()" data-i18n="nav_about">Our Doctor</a></li>
     <li><a href="posts/" onclick="toggleMobileMenu()" data-i18n="nav_blog">Blog</a></li>
     <li><button type="button" class="nav-quiz-btn" onclick="toggleMobileMenu();openQuiz()" data-i18n="nav_quiz">Treatment Quiz</button></li>
-    <li><a href="https://wa.me/6287736386388?text=Saya%20melihat%20treatment%20wajah%20dari%20website%20Aesthetic%20Clinic%20Revolushine%2C%20apakah%20bisa%20konsultasi%20terlebih%20dahulu%3F" class="nav-cta" onclick="toggleMobileMenu()" data-i18n="nav_book">Book Consultation</a></li>
+    <li><a href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20dari%20website%20revolushine.id%20%5BWEB-NAV%5D%20ingin%20jadwalkan%20Konsultasi%20Pertama%20Gratis%20dengan%20dr.%20Yoanita." class="nav-cta" onclick="toggleMobileMenu()" data-i18n="nav_book">Book Consultation</a></li>
   </ul>
 </div>
 
@@ -169,10 +188,19 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <button class="btn-hero-quiz" onclick="openQuiz()" data-i18n="btn_quiz">Treatment Quiz</button>
     </div>
     <div class="g-fade" style="margin-top:16px;">
-      <a href="https://wa.me/6287736386388?text=Saya%20melihat%20treatment%20wajah%20dari%20website%20Aesthetic%20Clinic%20Revolushine%2C%20apakah%20bisa%20konsultasi%20terlebih%20dahulu%3F" class="btn-book-hero" target="_blank" rel="noopener" data-i18n="nav_book">Book Consultation</a>
+      <a href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20dari%20website%20revolushine.id%20%5BWEB-HERO%5D%20ingin%20jadwalkan%20Konsultasi%20Pertama%20Gratis%20dengan%20dr.%20Yoanita." class="btn-book-hero" target="_blank" rel="noopener" data-i18n="nav_book">Book Consultation</a>
     </div>
   </div>
 </header>
+
+<!-- ── TRUST & USP BAR ── -->
+<section class="trust-bar section" id="trustBar" style="padding:24px 0;">
+  <div class="container" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;">
+    <span class="trust-badge" style="background:var(--card-bg,#fff);padding:10px 16px;border-radius:999px;font-weight:600;">Ditangani Langsung dr. Yoanita (Eks Beyoutiful by dr. Tompi)</span>
+    <span class="trust-badge" style="background:var(--card-bg,#fff);padding:10px 16px;border-radius:999px;font-weight:600;">Konsultasi Pertama 100% GRATIS</span>
+    <span class="trust-badge" style="background:var(--card-bg,#fff);padding:10px 16px;border-radius:999px;font-weight:600;">Tanpa Hard Upselling — Sesuai Kebutuhan Kulit</span>
+  </div>
+</section>
 
 <section class="results-section section" id="hotspot">
   <div class="results-wrap">
@@ -223,6 +251,70 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
   </div>
 </section>
 
+<section class="about-us section" id="about">
+  <div class="container dr-grid">
+    <div class="dr-image g-fade">
+      <picture><source srcset="img/revolushine.dryoanita.webp" type="image/webp"><img loading="lazy" decoding="async" src="img/revolushine.dryoanita.jpg" alt="Dr. Yoanita Pratiwi Budiwiyono" width="500" height="499"></picture>
+    </div>
+    <div class="dr-info g-fade">
+      <span class="tagline" data-i18n="about_tagline">Our Doctor</span>
+      <h2>dr. Yoanita Budiwiyono dipl. AAAM</h2>
+      <span class="creds" data-i18n="about_creds">American Academy of Aesthetic Medicine Board-Certified Aesthetic Physician</span>
+      
+      <p data-i18n="about_p1">Aesthetic Clinic Revolushine was built to bridge the gap between clinical excellence and heartfelt care. Led by dr. Yoanita, we provide a sanctuary where your concerns are heard, and treatments are meticulously customized. Our goal is to provide personalized care, transforming you to become #InsecureNoMore.</p>      
+      <div class="dr-cards-grid">
+
+        <div class="dr-card">
+          <div class="dr-card-head">
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            <span data-i18n="about_edu_head">Education</span>
+          </div>
+          <div class="dr-card-entries">
+            <div class="dr-entry">
+              <span class="dr-entry-year">2012</span>
+              <span class="dr-entry-text">FK Universitas Diponegoro</span>
+            </div>
+            <div class="dr-entry">
+              <span class="dr-entry-year">2021</span>
+              <span class="dr-entry-text" data-i18n="about_edu2">American Academy of Aesthetic Medicine Board-Certified Diploma of Aesthetic Medicine</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dr-card">
+          <div class="dr-card-head">
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 12h20"/></svg>
+            <span data-i18n="about_exp_head">Experience</span>
+          </div>
+          <div class="dr-card-entries">
+            <div class="dr-entry">
+              <span class="dr-entry-year">2020</span>
+              <span class="dr-entry-text">Beyoutiful by dr. Tompi</span>
+            </div>
+            <div class="dr-entry">
+              <span class="dr-entry-year">2021</span>
+              <span class="dr-entry-text">Beyoutiful by dr. Tompi Bandung</span>
+            </div>
+            <div class="dr-entry">
+              <span class="dr-entry-year">2022–2024</span>
+              <span class="dr-entry-text">Beyoutiful by dr. Tompi Surabaya</span>
+            </div>
+            <div class="dr-entry dr-entry-highlight">
+              <span class="dr-entry-year">2024–Now</span>
+              <div class="dr-entry-text">
+                <span data-i18n="about_exp_role">Owner & Founder</span><br>
+                <em>Aesthetic Clinic Revolushine</em>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
 <section class="treatment-carousel section">
   <span class="tagline g-fade" data-i18n="treat_tagline">Signature Procedures</span>
   <h2 class="title-treat g-fade" data-i18n-html="treat_h2">Our <em>Treatments.</em></h2>
@@ -235,6 +327,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <div class="content">
         <h3>Skin Rejuvenation & Boosters</h3>
         <p class="card-short-desc" data-i18n="card0_desc">Improving skin quality from within — hydration, brightness, and cell regeneration.</p>
+        <p class="price-from" style="margin:8px 0;font-weight:600;color:var(--accent,#D46091);"><span data-i18n="price_from">Mulai dari</span> <span>Rp 350.000</span> <!-- TODO: Update exact price --></p>
         <div class="t-card-bullets">
           <span class="t-card-bullet">Skinbooster</span>
           <span class="t-card-bullet">Salmon DNA (PN/PDRN)</span>
@@ -253,6 +346,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <div class="content">
         <h3>Clarity, Texture & Peeling</h3>
         <p class="card-short-desc" data-i18n="card1_desc">Deep cleansing, exfoliation, and skin surface repair for acne and scars.</p>
+        <p class="price-from" style="margin:8px 0;font-weight:600;color:var(--accent,#D46091);"><span data-i18n="price_from">Mulai dari</span> <span>Rp 350.000</span> <!-- TODO: Update exact price --></p>
         <div class="t-card-bullets">
           <span class="t-card-bullet">Diamond Silk</span>
           <span class="t-card-bullet">3-Step Peeling</span>
@@ -268,6 +362,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <div class="content">
         <h3>Lifting & Contouring</h3>
         <p class="card-short-desc" data-i18n="card2_desc">Facial structure shaping, fat reduction, and non-surgical skin tightening.</p>
+        <p class="price-from" style="margin:8px 0;font-weight:600;color:var(--accent,#D46091);"><span data-i18n="price_from">Mulai dari</span> <span>Rp 350.000</span> <!-- TODO: Update exact price --></p>
         <div class="t-card-bullets">
           <span class="t-card-bullet">LIFU Face & Neck</span>
           <span class="t-card-bullet">Jaw Shot / Botox Rahang</span>
@@ -284,6 +379,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <div class="content">
         <h3>Targeted Specific Solutions</h3>
         <p class="card-short-desc" data-i18n="card3_desc">Precision medical solutions for specific areas and targeted concerns.</p>
+        <p class="price-from" style="margin:8px 0;font-weight:600;color:var(--accent,#D46091);"><span data-i18n="price_from">Mulai dari</span> <span>Rp 350.000</span> <!-- TODO: Update exact price --></p>
         <div class="t-card-bullets">
           <span class="t-card-bullet">Panda Eyes</span>
           <span class="t-card-bullet">Hair Plasma</span>
@@ -299,6 +395,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <div class="content">
         <h3>Facial Experience</h3>
         <p class="card-short-desc" data-i18n="card4_desc">Relaxation and foundational skin maintenance treatments.</p>
+        <p class="price-from" style="margin:8px 0;font-weight:600;color:var(--accent,#D46091);"><span data-i18n="price_from">Mulai dari</span> <span>Rp 350.000</span> <!-- TODO: Update exact price --></p>
         <div class="t-card-bullets">
           <span class="t-card-bullet">Facial Luxury</span>
           <span class="t-card-bullet">Facial Korea</span>
@@ -343,6 +440,22 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
     <button class="promo-next" onclick="nextPromo()" aria-label="Next">&#8250;</button>
   </div>
   <p class="price-from" hidden style="text-align:center;color:var(--text-muted);font-size:16px;margin-top:20px;"><span data-i18n="price_from">Starting from</span> <span><!-- HARGA: isi nominal (mis. Rp 500rb) lalu hapus atribut "hidden" --></span></p>
+  <div class="promo-cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px;">
+    <div class="promo-card" style="border:1px solid #eee;border-radius:12px;padding:16px;">
+      <h3>Promo Hyaluronic Glow — Kulit Lebih Cerah & Lembap</h3>
+      <p>Skinbooster Hyaluronic untuk kulit glowing natural</p>
+      <p class="price-from" style="font-weight:600;color:var(--accent,#D46091);"><span data-i18n="price_from">Mulai dari</span> <span>Rp 350.000</span> <!-- TODO: Update exact price --></p>
+      <span style="display:inline-block;background:#ff4d4f;color:#fff;padding:4px 10px;border-radius:999px;font-size:12px;margin:8px 0;">Kuota Terbatas Bulan Ini</span>
+      <a href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20tertarik%20dengan%20Promo%20Hyaluronic%20Glow%20dari%20website%20%5BWEB-PROMO%5D.%20Boleh%20info%20jadwal%20dengan%20dr.%20Yoanita%3F" class="btn-primary" target="_blank" rel="noopener">Klaim Promo via WhatsApp</a>
+    </div>
+    <div class="promo-card" style="border:1px solid #eee;border-radius:12px;padding:16px;">
+      <h3>Promo Hyaluronic Boost — Hidrasi Maksimal</h3>
+      <p>Paket Skinbooster untuk kulit lebih kenyal</p>
+      <p class="price-from" style="font-weight:600;color:var(--accent,#D46091);"><span data-i18n="price_from">Mulai dari</span> <span>Rp 500.000</span> <!-- TODO: Update exact price --></p>
+      <span style="display:inline-block;background:#ff4d4f;color:#fff;padding:4px 10px;border-radius:999px;font-size:12px;margin:8px 0;">Promo Terbatas</span>
+      <a href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20tertarik%20dengan%20Promo%20Hyaluronic%20Boost%20dari%20website%20%5BWEB-PROMO%5D.%20Boleh%20info%20jadwal%20dengan%20dr.%20Yoanita%3F" class="btn-primary" target="_blank" rel="noopener">Klaim Promo via WhatsApp</a>
+    </div>
+  </div>
 </section>
 
 <section class="testimonials section" id="testimonials">
@@ -406,69 +519,6 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
         <p class="t-quote" data-i18n="testi9_quote">"saya yani dari Hongkong, jauh-jauh datang buat perawatan, happy banget dapat discount dari dokter Yoan, thanks Dok"</p>
         <div class="t-author">Yani Lam</div>
         <div class="t-treatment" data-i18n="testi9_treat">Aesthetic Clinic Revolushine</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="about-us section" id="about">
-  <div class="container dr-grid">
-    <div class="dr-image g-fade">
-      <picture><source srcset="img/revolushine.dryoanita.webp" type="image/webp"><img loading="lazy" decoding="async" src="img/revolushine.dryoanita.jpg" alt="Dr. Yoanita Pratiwi Budiwiyono" width="500" height="499"></picture>
-    </div>
-    <div class="dr-info g-fade">
-      <span class="tagline" data-i18n="about_tagline">Our Doctor</span>
-      <h2>dr. Yoanita Budiwiyono dipl. AAAM</h2>
-      <span class="creds" data-i18n="about_creds">American Academy of Aesthetic Medicine Board-Certified Aesthetic Physician</span>
-      
-      <p data-i18n="about_p1">Aesthetic Clinic Revolushine was built to bridge the gap between clinical excellence and heartfelt care. Led by dr. Yoanita, we provide a sanctuary where your concerns are heard, and treatments are meticulously customized. Our goal is to provide personalized care, transforming you to become #InsecureNoMore.</p>      
-      <div class="dr-cards-grid">
-
-        <div class="dr-card">
-          <div class="dr-card-head">
-            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            <span data-i18n="about_edu_head">Education</span>
-          </div>
-          <div class="dr-card-entries">
-            <div class="dr-entry">
-              <span class="dr-entry-year">2012</span>
-              <span class="dr-entry-text">FK Universitas Diponegoro</span>
-            </div>
-            <div class="dr-entry">
-              <span class="dr-entry-year">2021</span>
-              <span class="dr-entry-text" data-i18n="about_edu2">American Academy of Aesthetic Medicine Board-Certified Diploma of Aesthetic Medicine</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="dr-card">
-          <div class="dr-card-head">
-            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 12h20"/></svg>
-            <span data-i18n="about_exp_head">Experience</span>
-          </div>
-          <div class="dr-card-entries">
-            <div class="dr-entry">
-              <span class="dr-entry-year">2020</span>
-              <span class="dr-entry-text">Beyoutiful by dr. Tompi</span>
-            </div>
-            <div class="dr-entry">
-              <span class="dr-entry-year">2021</span>
-              <span class="dr-entry-text">Beyoutiful by dr. Tompi Bandung</span>
-            </div>
-            <div class="dr-entry">
-              <span class="dr-entry-year">2022–2024</span>
-              <span class="dr-entry-text">Beyoutiful by dr. Tompi Surabaya</span>
-            </div>
-            <div class="dr-entry dr-entry-highlight">
-              <span class="dr-entry-year">2024–Now</span>
-              <div class="dr-entry-text">
-                <span data-i18n="about_exp_role">Owner & Founder</span><br>
-                <em>Aesthetic Clinic Revolushine</em>
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </div>
@@ -585,7 +635,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <h2 data-i18n="foot_connect_h">Connect</h2>
       <ul>
         <li>
-          <a href="https://wa.me/6287736386388?text=Saya%20melihat%20treatment%20wajah%20dari%20website%20Aesthetic%20Clinic%20Revolushine%2C%20apakah%20bisa%20konsultasi%20terlebih%20dahulu%3F" class="foot-icon-link" target="_blank" rel="noopener">
+          <a href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20dari%20website%20revolushine.id%20%5BWEB-FOOTER%5D%20ingin%20jadwalkan%20Konsultasi%20Pertama%20Gratis%20dengan%20dr.%20Yoanita." class="foot-icon-link" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             <span data-i18n="foot_wa">WhatsApp</span>
           </a>
@@ -678,7 +728,7 @@ src="https://www.facebook.com/tr?id=4473264393002216&ev=PageView&noscript=1"
       <p class="q-label" data-i18n="quiz_result_label">Your Recommended Treatment</p>
       <div class="res-name" id="resName"></div>
       <p class="res-desc" id="resDesc"></p>
-      <a id="resWA" href="https://wa.me/6287736386388?text=Saya%20melihat%20treatment%20wajah%20dari%20website%20Aesthetic%20Clinic%20Revolushine%2C%20apakah%20bisa%20konsultasi%20terlebih%20dahulu%3F" class="btn-primary" target="_blank" rel="noopener" data-i18n="nav_book">Book Consultation</a>
+      <a id="resWA" href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20dari%20website%20revolushine.id%20%5BWEB-QUIZ%5D%20ingin%20jadwalkan%20Konsultasi%20Pertama%20Gratis%20dengan%20dr.%20Yoanita." class="btn-primary" target="_blank" rel="noopener" data-i18n="nav_book">Book Consultation</a>
       <div class="qpromo" id="qpromo">
         <div class="qpromo-offer">
           <p class="qpromo-tag" data-i18n="quiz_promo_tag">Special Offer</p>
