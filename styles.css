@@ -246,8 +246,17 @@ em{font-style:normal;color:var(--bg-dark);font-weight:300;}
   display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:600;
   margin-bottom:18px;flex-shrink:0;
 }
+.t-footer{
+  margin-top:auto;
+  display:flex;
+  align-items:flex-end;
+  gap:14px;
+  padding-top:8px;
+}
+.t-footer .t-avatar{margin-bottom:0;}
+.t-author-block{display:flex;flex-direction:column;gap:2px;min-width:0;}
 .t-stars{color:var(--accent);font-size:20px;letter-spacing:2px;margin-bottom:24px}
-.t-quote{font-size:21px;line-height:1.7;color:#555 !important;font-weight:300;font-style:normal;margin-bottom:32px;flex:1;}
+.t-quote{font-size:21px;line-height:1.7;color:#555 !important;font-weight:300;font-style:normal;margin-bottom:24px;}
 .t-author{font-size:18px;font-weight:500;color:var(--text-main);text-transform:uppercase;letter-spacing:1px;margin-top:auto;}
 .t-treatment{font-size:15px;color:var(--accent);margin-top:4px}
 .testi-hint{text-align:center;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#555 !important;opacity:.85;margin-bottom:32px;font-weight:400;}
