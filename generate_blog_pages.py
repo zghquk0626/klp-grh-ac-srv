@@ -521,7 +521,7 @@ def generate_post(p, prev_post, next_post):
     return f"""{head}
 {blogposting_jsonld(p)}
 {MEDICAL_JSONLD}
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../styles.css?v=2">
 </head>
 <body>
 {NAV.format(wa=WA_GENERIC)}
@@ -589,7 +589,7 @@ def generate_index(posts):
   </div>"""
     return f"""{head}
 {MEDICAL_JSONLD}
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../styles.css?v=2">
 </head>
 <body>
 {NAV.format(wa=WA_GENERIC)}

@@ -94,7 +94,7 @@ function handleTreatmentCardClick(index, event) {
 
   window.location.href = ['skin-rejuvenation','clarity-texture','lifting-contouring','targeted-solutions','facial-experience'][index] + '.html';
 }
-updateCarousel();
+if (typeof gsap !== 'undefined') { try { updateCarousel(); } catch (e) { console.warn('3D carousel init skipped:', e); } }
 
 // Touch swipe for 3D carousel
 (function() {
@@ -167,7 +167,7 @@ updateCarousel();
     done = true;
     injectFlickityCSS();
     if (typeof Flickity !== 'undefined') {
-      new Flickity('#tSlider', {
+      const flkty = new Flickity('#tSlider', {
         cellAlign: 'center',
         contain: true,
         wrapAround: true,
@@ -175,6 +175,18 @@ updateCarousel();
         prevNextButtons: false,
         pageDots: false
       });
+      // Equalize card heights so shorter slides don't leave a ragged bottom edge
+      function equalizeTestiHeights() {
+        const cards = sliderEl.querySelectorAll('.t-slide-card');
+        cards.forEach(c => { c.style.minHeight = ''; });
+        let max = 0;
+        cards.forEach(c => { max = Math.max(max, c.offsetHeight); });
+        cards.forEach(c => { c.style.minHeight = max + 'px'; });
+        flkty.resize();
+      }
+      // run after layout settles
+      setTimeout(equalizeTestiHeights, 50);
+      window.addEventListener('resize', equalizeTestiHeights);
     }
   }
   if ('IntersectionObserver' in window) {
@@ -490,7 +502,7 @@ function toggleFaq(btn) {
 
 // ── PROMO SLIDER ──
 let promoIdx = 0;
-const promoTotal = 2;
+const promoTotal = 4;
 let promoTimer;
 
 function goPromo(idx) {
@@ -535,7 +547,9 @@ if (document.getElementById('promoTrack')) {
 // ── PROMO LIGHTBOX ──
 const promoImages = [
   'img/revolushine-promo/20260924_hyaluronicpromo.jpeg',
-  'img/revolushine-promo/20260924_hyaluronicpromo2.jpeg'
+  'img/revolushine-promo/20260924_hyaluronicpromo2.jpeg',
+  'img/revolushine-promo/rvl-promo-filler.jpg',
+  'img/revolushine-promo/rvl-promo-prfl.jpg'
 ];
 let plbIdx = 0;
 
