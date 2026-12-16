@@ -746,7 +746,9 @@ function getChatCookie(key) {
     if (btn) { btn.disabled = true; btn.classList.add('done'); }
     pruneActions();
     const d = cd();
-    if (c.waMessage) {
+    if (c.wa) {
+      botSay(c.reply, () => addCtaLink('https://wa.me/6287736386388', c.cta || d.waCta, c.handoff || d.handoffText));
+    } else if (c.waMessage) {
       botSay(c.reply, () => addCtaLink(waLink(c.waMessage), c.cta || d.waCta, c.handoff || d.handoffText));
     } else {
       botSay(c.info, () => { if (c.url) addCtaLink(c.url, c.cta); });

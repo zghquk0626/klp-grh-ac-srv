@@ -21,9 +21,9 @@ const chatData = {
     handoffText: 'Our team is ready to help you. 👇',
     waCta: 'Click to continue the conversation on WhatsApp',
     chips: [
-      { label: '💬 Consult about my concern', reply: 'Of course! Tell us about your concern and our doctor will recommend the treatment that suits you best. ✨', waMessage: 'I would like to consult about my skin concern', handoff: 'We understand your concern. Our doctor will recommend the best treatment for you. 👇' },
-      { label: '📅 Book an appointment', reply: 'We\'d be happy to arrange a visit that fits your schedule. 🗓️', waMessage: 'I would like to book an appointment at Aesthetic Clinic Revolushine', handoff: 'We will help arrange a visit that fits your schedule. 👇' },
-      { label: '📋 Latest promos & packages', reply: 'Of course! Our team will share the latest promos and packages with you. 🎉', waMessage: 'Please inform me about the latest Aesthetic Clinic Revolushine promos', handoff: 'Our team will share the latest promos and packages with you. 👇' },
+      { label: '💬 Consult about my concern', reply: 'Of course! Tell us about your concern and our doctor will recommend the treatment that suits you best. ✨', wa: true, handoff: 'We understand your concern. Our doctor will recommend the best treatment for you. 👇' },
+      { label: '📅 Book an appointment', reply: 'We\'d be happy to arrange a visit that fits your schedule. 🗓️', wa: true, handoff: 'We will help arrange a visit that fits your schedule. 👇' },
+      { label: '📋 Latest promos & packages', reply: 'Of course! Our team will share the latest promos and packages with you. 🎉', wa: true, handoff: 'Our team will share the latest promos and packages with you. 👇' },
       { label: '🕙 Opening hours', info: 'We are open:\n📅 Monday – Saturday\n🕘 09.00 – 20.00 WIB\n📍 Plaza Graha Famili, Dukuhpakis, Surabaya' },
       { label: '📸 Our Instagram portfolio', info: 'See our treatment results on Instagram! ✨', url: 'https://www.instagram.com/revolushine.id/', cta: 'Open Instagram' }
     ],
@@ -50,9 +50,9 @@ const chatData = {
     handoffText: 'Tim kami siap membantu Anda. 👇',
     waCta: 'Klik untuk melanjutkan percakapan di WhatsApp',
     chips: [
-      { label: '💬 Konsultasi keluhan kulit saya', reply: 'Tentu! Ceritakan keluhanmu dan dokter kami akan merekomendasikan treatment yang paling sesuai. ✨', waMessage: 'Saya ingin konsultasi tentang keluhan kulit saya', handoff: 'Kami memahami keluhan Anda. Dokter kami akan merekomendasikan treatment yang paling sesuai. 👇' },
-      { label: '📅 Mau buat janji temu', reply: 'Siap! Tim kami akan bantu atur jadwal kunjungan yang paling cocok untukmu. 🗓️', waMessage: 'Saya ingin membuat appointment (janji temu) di Aesthetic Clinic Revolushine', handoff: 'Kami akan reservasikan jadwal Anda. 👇' },
-      { label: '📋 Info promo terbaru', reply: 'Tentunya! Tim kami akan membagikan info promo & paket terbaru. 🎉', waMessage: 'Tolong infokan promo terbaru Aesthetic Clinic Revolushine', handoff: 'Tim kami akan membagikan info promo & paket terbaru. 👇' },
+      { label: '💬 Konsultasi keluhan kulit saya', reply: 'Tentu! Ceritakan keluhanmu dan dokter kami akan merekomendasikan treatment yang paling sesuai. ✨', wa: true, handoff: 'Kami memahami keluhan Anda. Dokter kami akan merekomendasikan treatment yang paling sesuai. 👇' },
+      { label: '📅 Mau buat janji temu', reply: 'Siap! Tim kami akan bantu atur jadwal kunjungan yang paling cocok untukmu. 🗓️', wa: true, handoff: 'Kami akan reservasikan jadwal Anda. 👇' },
+      { label: '📋 Info promo terbaru', reply: 'Tentunya! Tim kami akan membagikan info promo & paket terbaru. 🎉', wa: true, handoff: 'Tim kami akan membagikan info promo & paket terbaru. 👇' },
       { label: '🕙 Jam berapa buka?', info: 'Kami buka:\n📅 Senin – Sabtu\n🕘 09.00 – 20.00 WIB\n📍 Plaza Graha Famili, Dukuhpakis, Surabaya' },
       { label: '📸 Lihat portfolio kami', info: 'Lihat hasil treatment kami di Instagram! ✨', url: 'https://www.instagram.com/revolushine.id/', cta: 'Buka Instagram' }
     ],
