@@ -223,7 +223,7 @@ function showResult(){
   document.querySelectorAll('.qdot').forEach(d => d.classList.add('on'));
   document.getElementById('resName').textContent = result.n;
   document.getElementById('resDesc').textContent = result.d;
-  const msg = `Halo Revolushine, saya baru selesai Treatment Quiz di website [WEB-QUIZ] dengan rekomendasi: ${result.n}. Saya ingin konsultasi gratis dengan dr. Yoanita.`;
+  const msg = `Halo Revolushine, saya baru selesai Treatment Quiz di website revolushine.id [WEB-QUIZ] dengan rekomendasi: ${result.n}. Saya ingin konsultasi gratis dengan dr. Yoanita.`;
   document.getElementById('resWA').href = `https://wa.me/6287736386388?text=${encodeURIComponent(msg)}`;
   quizPromo.treatment = result.n;
   quizPromo.problems = getQuizProblemLabels();
