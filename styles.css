@@ -552,3 +552,25 @@ footer{background:var(--bg-primary);padding:80px 64px 40px;border-top:1px solid 
 .quiz-mid-text{font-size:16px;color:var(--text-main);margin:0 0 20px;line-height:1.6;}
 .quiz-mid-close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:22px;cursor:pointer;color:var(--text-main);}
 @keyframes popIn{from{transform:scale(.9);opacity:0;}to{transform:scale(1);opacity:1;}}
+
+/* ── STICKY MOBILE CTA BAR ── */
+.sticky-mobile-cta{display:none;}
+@media(max-width:768px){
+  .sticky-mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:998;gap:8px;padding:10px 12px;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);box-shadow:0 -4px 20px rgba(0,0,0,.12);}
+  .sticky-mobile-cta a,.sticky-mobile-cta button{flex:1;text-align:center;padding:12px 8px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;border:none;cursor:pointer;}
+  .sticky-mobile-cta .smc-wa{background:#25d366;color:#fff;}
+  .sticky-mobile-cta .smc-quiz{background:#D46091;color:#fff;}
+  body{padding-bottom:72px;}
+}
+
+/* ── EXIT INTENT POPUP ── */
+.exit-intent-popup{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);}
+.exit-intent-popup[hidden]{display:none;}
+.exit-intent-card{position:relative;background:#fff;border-radius:20px;padding:36px 28px;text-align:center;max-width:420px;width:90%;box-shadow:0 20px 60px rgba(0,0,0,.25);animation:popIn .35s var(--ease);}
+.exit-intent-title{font-size:22px;margin:0 0 8px;color:var(--bg-dark);}
+.exit-intent-text{font-size:16px;color:var(--text-main);margin:0 0 20px;line-height:1.6;}
+.exit-intent-close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:22px;cursor:pointer;color:var(--text-main);}
+.exit-intent-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.exit-intent-actions a,.exit-intent-actions button{padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:none;cursor:pointer;}
+.exit-intent-actions .ei-cta{background:#25d366;color:#fff;}
+.exit-intent-actions .ei-secondary{background:#f2f2f2;color:#333;}

@@ -215,6 +215,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<!-- ── SOCIAL PROOF & FOLLOW ── -->
+<section class="section" id="socialProof" style="padding:24px 0;">
+  <div class="container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:900px;margin:0 auto;">
+    <a href="https://share.google/bCpe7lgQW2T0xx9hM" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;border:1px solid #eee;border-radius:16px;padding:20px;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06);">
+      <div style="font-size:28px;color:#fbbc04;margin-bottom:6px;">★★★★★</div>
+      <h3 style="margin:0 0 6px;font-size:18px;color:#222;">Ulasan di Google</h3>
+      <p style="margin:0 0 10px;font-size:14px;color:#555;line-height:1.5;">Baca pengalaman pasien kami langsung di Google Reviews.</p>
+      <span style="color:#D46091;font-weight:600;font-size:14px;">Lihat ulasan →</span>
+    </a>
+    <a href="https://www.instagram.com/revolushine.id/?hl=en" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;border:1px solid #eee;border-radius:16px;padding:20px;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06);">
+      <div style="font-size:28px;margin-bottom:6px;">📸</div>
+      <h3 style="margin:0 0 6px;font-size:18px;color:#222;">Follow Instagram Kami</h3>
+      <p style="margin:0 0 10px;font-size:14px;color:#555;line-height:1.5;">@revolushine.id — hasil treatment, promo, dan tips kulit terbaru.</p>
+      <span style="color:#D46091;font-weight:600;font-size:14px;">Buka Instagram →</span>
+    </a>
+  </div>
+</section>
+
 <section class="results-section section" id="hotspot">
   <div class="results-wrap">
     <div class="ba-main g-fade">
@@ -679,7 +697,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="https://share.google/8bDS7EQUC5UBWy87x" target="_blank" rel="noopener" data-i18n="foot_address" style="color:inherit;text-decoration:none;">Plaza Graha Famili, Ruko, Jl. Mayjend. Jonosewojo D-3A, Pradahkalikendal, Kec. Dukuhpakis, Surabaya.</a>
         </li>
         <li>
-          <a href="https://www.google.com/maps/search/?api=1&query=Aesthetic+Clinic+Revolushine+Surabaya" class="foot-icon-link" target="_blank" rel="noopener">
+          <a href="https://share.google/bCpe7lgQW2T0xx9hM" class="foot-icon-link" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
             <span data-i18n="foot_review">See our Google reviews</span>
           </a>
@@ -772,6 +790,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
       <div style="text-align:center"><button class="btn-retry" onclick="resetQuiz()" data-i18n="quiz_retry">← Take the quiz again</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── STICKY MOBILE CTA BAR ── -->
+<div class="sticky-mobile-cta" id="stickyMobileCta">
+  <a class="smc-wa" href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20dari%20website%20revolushine.id%20%5BWEB-MOBILE%5D%20ingin%20jadwalkan%20Konsultasi%20Pertama%20Gratis%20dengan%20dr.%20Yoanita." target="_blank" rel="noopener">💬 WhatsApp</a>
+  <button type="button" class="smc-quiz" onclick="openQuiz()">Treatment Quiz</button>
+</div>
+
+<!-- ── EXIT INTENT POPUP ── -->
+<div class="exit-intent-popup" id="exitIntentPopup" hidden>
+  <div class="exit-intent-card">
+    <button class="exit-intent-close" onclick="closeExitIntent()" aria-label="Close">&#10005;</button>
+    <h3 class="exit-intent-title" data-i18n="exit_intent_title">Yakin melewatkan promo ini?</h3>
+    <p class="exit-intent-text" data-i18n="exit_intent_text">Promo terbatas bulan ini. Klaim sekarang sebelum kuota habis.</p>
+    <div class="exit-intent-actions">
+      <a class="ei-cta" href="https://wa.me/6287736386388?text=Halo%20Revolushine%2C%20saya%20tertarik%20dengan%20promo%20dari%20website%20%5BWEB-EXIT%5D.%20Boleh%20info%20jadwal%20dengan%20dr.%20Yoanita%3F" target="_blank" rel="noopener" onclick="closeExitIntent()">Klaim Promo</a>
+      <button type="button" class="ei-secondary" onclick="closeExitIntent()">Nanti Saja</button>
     </div>
   </div>
 </div>

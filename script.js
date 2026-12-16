@@ -266,6 +266,25 @@ function closeQuizMidPopup(){ const el = document.getElementById('quizMidPopup')
   }, { passive: true });
 })();
 
+// ── EXIT INTENT POPUP ──
+function openExitIntent(){ const el = document.getElementById('exitIntentPopup'); if (el) el.hidden = false; }
+function closeExitIntent(){ const el = document.getElementById('exitIntentPopup'); if (el) el.hidden = true; try { sessionStorage.setItem('exitIntentShown','1'); } catch(e){} }
+window.closeExitIntent = closeExitIntent;
+(function(){
+  if (!document.getElementById('exitIntentPopup')) return;
+  if (sessionStorage.getItem('exitIntentShown')) return;
+  let shown = false;
+  function show(){ if (shown) return; if (sessionStorage.getItem('exitIntentShown')) return; shown = true; openExitIntent(); }
+  document.addEventListener('mouseleave', function(e){ if (e.clientY <= 0) show(); });
+  // mobile fallback: trigger near bottom
+  window.addEventListener('scroll', function(){
+    if (shown) return;
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    if (max > 0 && window.scrollY / max >= 0.8) show();
+  }, { passive: true });
+})();
+
 // ── END-OF-QUIZ PROMO (free first consultation) ──
 const quizPromo = { treatment: '', problems: '' };
 
